@@ -47,6 +47,7 @@
     "react-google-login": "5.1.20",
     "react-google-maps": "9.4.5",
     "react-icons": "3.10.0",
+    "react-is": "^16.13.1",
     "react-lottie": "1.2.3",
     "react-router-dom": "5.1.2",
     "react-scripts": "3.4.1",
@@ -77,5 +78,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "xlsx": "npm:tempa-xlsx@0.8.20"
   }
 }
