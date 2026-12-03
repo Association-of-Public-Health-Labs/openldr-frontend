@@ -77,5 +77,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "xlsx": "npm:tempa-xlsx@0.8.20"
   }
 }
