@@ -1,5 +1,7 @@
 FROM node:18-alpine AS build
-RUN apk add --no-cache git
+RUN apk add --no-cache git \
+ && git config --global url."https://github.com/".insteadOf ssh://git@github.com/ \
+ && git config --global --add url."https://github.com/".insteadOf git@github.com:
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm install --legacy-peer-deps --no-audit --no-fund
