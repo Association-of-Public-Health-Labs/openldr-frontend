@@ -1,4 +1,5 @@
 FROM node:18-alpine AS build
+RUN apk add --no-cache git
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm install --legacy-peer-deps --no-audit --no-fund
